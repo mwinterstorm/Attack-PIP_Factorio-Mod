@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+  Features:
+    - Added a live camera for hostile damage to player-owned entities, including on other surfaces.
+    - Added a movable camera window with Remote View, pinning, auto-hide, and dismissal by location.
+    - Added a retarget cooldown that remembers one other attack and gives incoming damage priority.
+    - Added an optional per-player alert when friendly turrets hit enemies.
+    - Added per-player camera size, zoom, timeout, and retarget settings.

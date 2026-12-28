@@ -5,6 +5,6 @@
   "author": "Mark White-Robinson",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.1.0"],
-  "description": "Shows a live picture-in-picture camera when enemies damage your entities, with an option to show turret engagements."
+  "description": "Get a live picture-in-picture view when enemies damage your factory. Pin the camera, jump to Remote View, or enable turret alerts."
 }
 
