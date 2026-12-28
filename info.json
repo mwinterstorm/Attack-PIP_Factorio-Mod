@@ -1,0 +1,10 @@
+{
+  "name": "attack-pip",
+  "version": "0.1.0",
+  "title": "Attack Picture-in-Picture",
+  "author": "Mark White-Robinson",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1.0"],
+  "description": "Opens a live picture-in-picture camera window when enemies attack your entities."
+}
+
