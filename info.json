@@ -5,6 +5,6 @@
   "author": "Mark White-Robinson",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.1.0"],
-  "description": "Opens a live picture-in-picture camera window when enemies attack your entities."
+  "description": "Shows a live picture-in-picture camera when enemies damage your entities, with an option to show turret engagements."
 }
 

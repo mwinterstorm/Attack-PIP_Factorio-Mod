@@ -7,6 +7,13 @@ data:extend({
     order = "0"
   },
   {
+    type = "bool-setting",
+    name = "attack-pip-turret-engagements",
+    setting_type = "runtime-per-user",
+    default_value = false,
+    order = "1"
+  },
+  {
     type = "int-setting",
     name = "attack-pip-timeout-seconds",
     setting_type = "runtime-per-user",
